@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | Stuart Matthew A| **Reg. No.:** | 26012784 |
+| **Name:** | KARTHIKEYAN K | **Reg. No.:** | 26009165 |
 |---|---|---|---|
-| **Date:** |27/11/2026 | **Batch / Section:** | 19EE305-26ODJ088 |
+| **Date:** |22/11/2026 | **Batch / Section:** | 19EE305-26ODJ088 |
 
 ---
 
